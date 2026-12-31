@@ -53,8 +53,8 @@ namespace Karaoke
         public const string Trouble = "เพื่อนสแกนแล้วไม่ขึ้น";
         public const string TroubleLine = "1. ให้มือถือต่อ Wi-Fi เดียวกับคอมเครื่องนี้ เน็ตมือถือใช้ไม่ได้\n\n2. ถ้ามีหลายที่อยู่ให้เลือก ลองเปลี่ยนเป็นอีกอันแล้วสแกนใหม่\n\n3. Wi-Fi ของร้านหรือหอพักมักกันไม่ให้เครื่องคุยกัน\nให้เลือก \"เน็ตไหนก็ได้ ผ่าน Cloudflare\" แทน";
         public const string AskClose = "ปิดโปรแกรมไหม\n\nจอและมือถือทุกเครื่องจะหลุด\nห้องกับคิวเพลงยังอยู่เมื่อเปิดใหม่";
-        public const string By = "Powered BY Mr.KKD  ·  www.kpwebappstudio.tech";
-        public const string BySite = "https://www.kpwebappstudio.tech";
+        public const string By = "UDEE-SHOP.  ·  https://maps.app.goo.gl/jSYSVvHWHqvYhKPo7";
+        public const string BySite = "https://maps.app.goo.gl/jSYSVvHWHqvYhKPo7";
         public const string KeyTitle = "ปุ่มค้นหา YouTube";
         public const string KeyLine = "ไม่ใส่ก็ใช้ได้ เพื่อนเลือกจากคลังเพลงหรือวางลิงก์ YouTube แทน\n\nถ้าอยากให้ค้นจากมือถือได้เลย\nต้องมีคีย์ YouTube Data API v3 ของคุณเอง\n(ฟรี ค้นได้ 100 ครั้งต่อวัน) คีย์เก็บไว้ในคอมเครื่องนี้เท่านั้น";
         public const string KeyWhere = "วิธีขอคีย์";
