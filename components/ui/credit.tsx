@@ -4,7 +4,7 @@ import { copy } from '@/lib/copy'
 export function Credit() {
   return (
     <a className="credit" href={`https://${copy.credit.site}`} target="_blank" rel="noopener">
-      <img src="/art/kp-logไ.webp" alt="KP Webapp Studio" />
+      <img src="/art/udee-logo.jpg" alt="KP Webapp Studio" />
       <span>{copy.credit.by} <b>{copy.credit.name}</b><small>{copy.credit.site}</small></span>
     </a>
   )
