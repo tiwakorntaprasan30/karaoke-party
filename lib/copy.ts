@@ -26,7 +26,7 @@ export const copy = {
     backTv: (code: string) => (code ? `กลับไปจอห้อง ${code}` : 'กลับไปจอเดิม'),
   },
 
-  credit: { by: 'Powered by', name: 'Mr.KKD', site: 'www.kpwebappstudio.tech' },
+  credit: { by: 'Powered BY', name: 'Mr.KKD', site: 'www.kpwebappstudio.tech' },
 
   install: {
     title: 'ติดตั้งเป็นแอป',
