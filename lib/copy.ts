@@ -26,7 +26,7 @@ export const copy = {
     backTv: (code: string) => (code ? `กลับไปจอห้อง ${code}` : 'กลับไปจอเดิม'),
   },
 
-  credit: { by: 'Powered by', name: 'UDEE-SHOP', site: 'https://maps.app.goo.gl/jSYSVvHWHqvYhKPo7' },
+  credit: { by: 'ร้าน', name: 'UDEE-SHOP', site: 'Powered by Mr.KKD' },
 
   install: {
     title: 'ติดตั้งเป็นแอป',
